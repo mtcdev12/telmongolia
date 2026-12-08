@@ -15,6 +15,7 @@ const Page = () => {
       <div id="director-greeting" className="scroll-mt-6 border border-slate-300 p-6 rounded-2xl">
         <div className="grid items-start gap-6 xl:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]">
           <div className="w-full max-w-[400px] justify-self-center xl:justify-self-start">
+             <div className="bg-white w-[50px] h-[50px]" />
             <Image
               src="/assets/images/gzahiral2.png"
               width={10783}
@@ -36,7 +37,7 @@ const Page = () => {
 компанийн дунд хугацааны төлөвлөгөөг хэрэгжүүлэх ажлын хүрээнд 2022 оноос
 өндөр хурдны шилэн кабелийн FТТH технологиор суурин утас, интернэт, ОТТ багц
 үйлчилгээг Улаанбаатар хотын 4 дүүрэг, 80 сумдад нийт 6000 гаруй хэрэглэгчдэд
-хүргэн, төслийг амжилттай хэрэгжүүлж эхлээд байна. 2026 оноос wifi 6 технологид
+хүргэн, төслийг амжилттай хэрэгжүүлж эхлээд байна. 2026 оноос WIFI 6 технологид
 суурилсан гуравласан үйлчилгээний хамрах хүрээгээ тэлж, 94 сум 103 байршилд
 өргөтгөл хийгээд байна.
 Нийгмийн хариуцлагын хүрээнд хүүхэд, багачуудыг эрсдэлд өртөхөөс
