@@ -60,6 +60,7 @@
     "zod": "^3.25.76"
   },
   "devDependencies": {
+    "@next/swc-wasm-nodejs": "^13.4.9",
     "@tailwindcss/line-clamp": "^0.4.4",
     "tsx": "^4.23.15",
     "vitest": "^2.1.9"

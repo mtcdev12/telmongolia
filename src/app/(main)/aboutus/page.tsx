@@ -16,7 +16,7 @@ const Page = () => {
         <div className="grid items-start gap-6 xl:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]">
           <div className="w-full max-w-[400px] justify-self-center xl:justify-self-start">
             <Image
-              src="/assets/images/gutseth_zahiral.png"
+              src="/assets/images/gzahiral2.png"
               width={10783}
               height={15917}
               sizes="(max-width: 440px) 100vw, 400px"
