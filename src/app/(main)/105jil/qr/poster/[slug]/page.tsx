@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import PrintButton from "@/components/jil105/print-button";
 import { findUnit, groupOf, isAdminKey, unitQrSvg } from "@/lib/aimags105";
 
-export const metadata = { title: "105 жил постер", robots: { index: false, follow: false } };
+export const metadata = { title: "Монголын Цахилгаан Холбоо ХК", robots: { index: false, follow: false } };
 export const dynamic = "force-dynamic";
 
 const PRINT_CSS = `

@@ -4,7 +4,7 @@ import Timeline105 from "@/components/jil105/timeline";
 import { groupOf, verifyUnitLink } from "@/lib/aimags105";
 
 export const metadata = {
-  title: "Цахилгаан холбооны 105 жил | Телеком Монголиа",
+  title: "Монголын Цахилгаан Холбоо ХК",
   robots: { index: false, follow: false },
 };
 

@@ -4,7 +4,7 @@ import Explorer105 from "@/components/jil105/explorer";
 import { UNITS_105, isAdminKey, unitQrSvg, unitUrl } from "@/lib/aimags105";
 
 export const metadata = {
-  title: "105 жил — QR код үүсгэх",
+  title: "Монголын Цахилгаан Холбоо ХК",
   robots: { index: false, follow: false },
 };
 export const dynamic = "force-dynamic";
