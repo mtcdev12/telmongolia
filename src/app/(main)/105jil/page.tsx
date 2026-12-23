@@ -1,7 +1,9 @@
 import Image from "next/image";
 import { Clock, Mail, MapPin, Phone, QrCode } from "lucide-react";
+import Album105 from "@/components/jil105/album";
 import Timeline105 from "@/components/jil105/timeline";
 import { groupOf, verifyUnitLink } from "@/lib/aimags105";
+import { HISTORY_105 } from "@/lib/history105";
 
 export const metadata = {
   title: "Монголын Цахилгаан Холбоо ХК",
@@ -34,6 +36,16 @@ export default function Page({ searchParams }: { searchParams: { u?: string; t?:
 
   const group = groupOf(unit.group);
   const loc = unit.location;
+  const history = HISTORY_105[unit.slug];
+
+  // Түүхтэй нэгж: ердийн хуудасны оронд түүхэн цомог
+  if (history) {
+    return (
+      <div className="pb-6 pt-4">
+        <Album105 history={history} name={unit.name} meta={`${group.name}, ${unit.place}`} videos={unit.videos} />
+      </div>
+    );
+  }
 
   return (
     <div className="pb-6 pt-4">

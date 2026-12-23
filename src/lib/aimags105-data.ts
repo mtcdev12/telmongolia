@@ -23,6 +23,8 @@ export type Unit105 = {
   /** Газрын зураг дээрх байрлал (багана, мөр) — зөвхөн аймагт */
   tile?: [number, number];
   location?: ServiceLocation;
+  /** Нэгжийн хуудсанд харуулах бичлэгүүд (public/assets/videos/105/) */
+  videos?: { title: string; src: string; poster?: string }[];
 };
 
 const loc = (name: string) => VERIFIED_SERVICE_LOCATIONS.find((l) => l.name === name);
@@ -57,6 +59,21 @@ const CITY: Unit105[] = VERIFIED_SERVICE_LOCATIONS.filter((l) => l.region === "�
   place: l.address.split(",")[0],
   location: l,
 }));
+// Багануур: холбоо барих мэдээлэл нь contact.ts-д баталгаажаагүй тул location-гүй
+CITY.push({
+  slug: "ub-baganuur",
+  name: "Багануурын холбооны газар",
+  short: "Багануурын холбооны газар",
+  group: "city",
+  place: "Багануур дүүрэг",
+  videos: [
+    {
+      title: "Бидний бахархал – бидний түүх",
+      src: "/assets/videos/105/baganuur-tuukh.mp4",
+      poster: "/assets/images/105/baganuur/video-poster.webp",
+    },
+  ],
+});
 
 // 3. Аймгийн холбооны газар — 21 аймаг, цагаан толгойн дарааллаар
 const AIMAG_INFO: [slug: string, aimag: string, center: string, tile: [number, number]][] = [
