@@ -156,17 +156,17 @@ const PayBill = ({ user_id, onCardClose, locale = "mn" }: PayBillProps) => {
                                 <span>{isEnglish ? "Bank transfer" : "Банк шилжүүлэг"}</span>
                               </FormLabel>
                             </FormItem>
-                            <FormItem className="radiopay h-[120px] w-[140px] rounded-2xl p-2">
-                              <FormControl><RadioGroupItem value="digipay" disabled={!digipayAvailable} /></FormControl>
-                              <FormLabel className="flex flex-col items-center justify-center gap-1 text-center font-normal">
-                                <img src="/assets/images/digipay.png" alt="Digi Pay" className="h-[60px] w-[60px] rounded-xl object-contain" />
-                                <span>
-                                  {digipayAvailable
-                                    ? isEnglish ? "Digi Pay" : "ХААН Банкны Digi Pay"
-                                    : isEnglish ? "Digi Pay · unavailable" : "Digi Pay · Идэвхжээгүй"}
-                                </span>
-                              </FormLabel>
-                            </FormItem>
+                              {/* <FormItem className="radiopay h-[120px] w-[140px] rounded-2xl p-2">
+                                <FormControl><RadioGroupItem value="digipay" disabled={!digipayAvailable} /></FormControl>
+                                <FormLabel className="flex flex-col items-center justify-center gap-1 text-center font-normal">
+                                  <img src="/assets/images/digipay.png" alt="Digi Pay" className="h-[60px] w-[60px] rounded-xl object-contain" />
+                                  <span>
+                                    {digipayAvailable
+                                      ? isEnglish ? "Digi Pay" : "ХААН Банкны Digi Pay"
+                                      : isEnglish ? "Digi Pay · unavailable" : "Digi Pay · Идэвхжээгүй"}
+                                  </span>
+                                </FormLabel>
+                              </FormItem> */}
                           </RadioGroup>
                         </FormControl>
                         {!digipayAvailable && (
