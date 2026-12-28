@@ -88,6 +88,10 @@ const Navbar = () => {
             <NavItem href="/bonus">Урамшуулал</NavItem>
             <NavItem href="/news">Мэдээ мэдээлэл</NavItem>
             <NavItem href="/help">Тусламж</NavItem>
+            {/* 105 жилийн лого — зөвхөн чимэглэл, дарах боломжгүй. Мэдээлэл нь зөвхөн номын QR-ээр нээгдэнэ. */}
+            <li className="pointer-events-none select-none" aria-hidden="true">
+              <Image src="/assets/images/105/logo-105-white.webp" alt="" width={800} height={424} className="h-10 w-auto" draggable={false} />
+            </li>
           </ul>
 
           {/* Right buttons */}
@@ -176,6 +180,9 @@ const Navbar = () => {
             <MobileLink href="/help" onClose={handleClose}>
               Тусламж
             </MobileLink>
+            <div className="pointer-events-none select-none" aria-hidden="true">
+              <Image src="/assets/images/105/logo-105-white.webp" alt="" width={800} height={424} className="h-12 w-auto" draggable={false} />
+            </div>
 
             <LanguageSwitchLink
               locale="en"
