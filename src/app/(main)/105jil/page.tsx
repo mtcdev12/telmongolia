@@ -42,7 +42,7 @@ export default function Page({ searchParams }: { searchParams: { u?: string; t?:
   if (history) {
     return (
       <div className="pb-6 pt-4">
-        <Album105 history={history} name={unit.name} meta={`${group.name}, ${unit.place}`} videos={unit.videos} />
+        <Album105 history={history} name={unit.name} meta={`${group.name}, ${unit.place}`} videos={unit.videos} location={loc} />
       </div>
     );
   }
