@@ -74,6 +74,14 @@ CITY.push({
     },
   ],
 });
+// Налайх: холбоо барих мэдээлэл, түүх нь хараахан ирээгүй
+CITY.push({
+  slug: "ub-nalaikh",
+  name: "Налайхын холбооны газар",
+  short: "Налайхын холбооны газар",
+  group: "city",
+  place: "Налайх дүүрэг",
+});
 
 // 3. Аймгийн холбооны газар — 21 аймаг, цагаан толгойн дарааллаар
 const AIMAG_INFO: [slug: string, aimag: string, center: string, tile: [number, number]][] = [
